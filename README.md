@@ -39,7 +39,7 @@ Once installed, the SAP HANA CLI MCP server appears in your MCP Servers list. Gi
 ## Prerequisites
 
 - **VS Code** 1.101.0 or later
-- **Node.js** 20.19.0 or later (for npx)
+- **Node.js** 22.0.0 or later (Node.js 24 LTS recommended, for npx)
 - **SAP HANA** database (Cloud or on-premise) with connection credentials
 
 ## Database Connection
